@@ -2,7 +2,7 @@
 
 **EyeCanSee. Photos, videos, 3D, CAD and PDFs: one program.**
 
-[EyeCanSee](https://eyecansee.app/) is a free, open source (GPL-3.0-or-later) viewer and manager for photos, videos, 3D models, CAD drawings and PDFs, with an image editor. Images and PDFs can be printed, one or many at once.
+[EyeCanSee](https://eyecansee.app/) is one place to manage your photos, videos, 3D models, CAD drawings and PDFs, wherever they are. Free and open source (GPL-3.0-or-later). Images and PDFs can be printed, one or many at once.
 
 This [Scoop](https://scoop.sh) bucket installs the portable Windows version, the same zip published on the [EyeCanSee releases](https://github.com/IoSonoPiero/eyecansee/releases) page.
 
