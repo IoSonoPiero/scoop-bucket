@@ -20,6 +20,6 @@ scoop update eyecansee
 scoop uninstall eyecansee
 ```
 
-Settings, thumbnails and downloaded components stay in `%APPDATA%\eyecansee` and `%LOCALAPPDATA%\eyecansee`, and `scoop uninstall` does not remove them.
+Settings, thumbnails and downloaded components stay in `%APPDATA%\eyecansee` and `%LOCALAPPDATA%\eyecansee`.
 
 The manifest is updated automatically when a new version of EyeCanSee is released. Problems with EyeCanSee itself go to its [issues](https://github.com/IoSonoPiero/eyecansee/issues).

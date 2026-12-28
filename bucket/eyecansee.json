@@ -3,11 +3,7 @@
     "description": "Viewer and manager for photos, videos, 3D models, CAD drawings and PDFs, with an image editor",
     "homepage": "https://eyecansee.app/",
     "license": "GPL-3.0-or-later",
-    "notes": [
-        "Settings stay in %APPDATA%\\eyecansee, thumbnails and downloaded components in %LOCALAPPDATA%\\eyecansee.",
-        "They are not removed by 'scoop uninstall'.",
-        "Update EyeCanSee with 'scoop update eyecansee'."
-    ],
+    "notes": "Settings stay in %APPDATA%\\eyecansee, thumbnails and downloaded components in %LOCALAPPDATA%\\eyecansee.",
     "architecture": {
         "64bit": {
             "url": "https://github.com/IoSonoPiero/eyecansee/releases/download/v0.79.0/EyeCanSee-0.79.0-windows-x64.zip",
